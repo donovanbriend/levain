@@ -20,9 +20,9 @@ Bûches de Noël, galettes, pièces montées, pains en nombre pour un mariage : 
 | **Boutique** `/b/<adresse>` | les clients | Le client remplit son bon de commande, choisit un jour puis un créneau (les créneaux complets ne sont pas proposés) et suit sa commande sur une page de confirmation. |
 
 <p align="center">
-  <img src="docs/boutique.png" alt="Boutique publique sur mobile : produits et formats, avec quantités" width="260">
+  <img src="docs/boutique-mobile.png" alt="Boutique publique sur mobile : produits et formats, avec quantités" width="260">
   &nbsp;&nbsp;
-  <img src="docs/fournee.png" alt="Fournée imprimable : quantités à produire par produit et format, puis la liste des retraits" width="420">
+  <img src="docs/fournee-feuille.png" alt="Fournée imprimable : quantités à produire par produit et format, puis la liste des retraits" width="420">
 </p>
 <p align="center"><sub>La boutique d'une boulangerie, sur mobile · la fournée du lendemain, prête à imprimer</sub></p>
 
