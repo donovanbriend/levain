@@ -8,8 +8,11 @@ export function configure(app: INestApplication) {
   const express = app as NestExpressApplication;
   // Derrière nginx-proxy-manager : faire confiance au proxy local pour l'IP client (limites de débit).
   express.set('trust proxy', ['loopback', 'uniquelocal']);
+  // En HTTPS (production derrière le proxy) seulement : forcer https et HSTS casserait le mode dev en http.
+  const https = process.env.HTTPS_ONLY === 'true';
   app.use(
     helmet({
+      strictTransportSecurity: https,
       contentSecurityPolicy: {
         directives: {
           defaultSrc: ["'self'"],
@@ -19,6 +22,7 @@ export function configure(app: INestApplication) {
           scriptSrc: ["'self'"],
           connectSrc: ["'self'"],
           frameAncestors: ["'none'"],
+          upgradeInsecureRequests: https ? [] : null,
         },
       },
     }),

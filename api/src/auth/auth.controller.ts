@@ -41,7 +41,8 @@ export class AuthController {
     res.cookie(SESSION_COOKIE, await this.auth.sign(session), {
       httpOnly: true,
       sameSite: 'lax',
-      secure: process.env.COOKIE_SECURE === 'true',
+      // Derrière le proxy HTTPS, req.secure vient de X-Forwarded-Proto (trust proxy).
+      secure: res.req.secure,
       maxAge: WEEK,
       path: '/',
     });
