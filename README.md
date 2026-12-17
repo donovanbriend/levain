@@ -6,7 +6,7 @@ Bûches de Noël, galettes, pièces montées, pains en nombre pour un mariage : 
 
 > Projet personnel conçu comme un SaaS B2B multi-boulangeries. La boulangerie de démonstration, *Le Fournil d'Augustine*, est fictive. Son carnet est régénéré chaque nuit autour de la date du jour, en suivant la saison (bûches en décembre, galettes en janvier).
 
-![Le carnet : les bons du jour rangés par heure de retrait](docs/carnet.png)
+![Levain : le carnet de commandes, la boutique sur mobile et la fournée imprimée](docs/vitrine.png)
 
 ## Ce que fait la V1
 
