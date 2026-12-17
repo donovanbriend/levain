@@ -1,0 +1,10 @@
+{
+  "name": "levain",
+  "private": true,
+  "description": "Précommandes pour boulangeries artisanales : carnet de commandes, fournée du lendemain, boutique en ligne.",
+  "scripts": {
+    "setup": "cd api && npm ci && cd ../web && npm ci",
+    "dev": "cd web && npm run build && cd ../api && npm run dev",
+    "test": "cd api && npm test"
+  }
+}
