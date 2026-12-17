@@ -19,9 +19,12 @@ Bûches de Noël, galettes, pièces montées, pains en nombre pour un mariage : 
 | **Réglages** | le boulanger | Horaires de retrait par jour (plusieurs plages), durée et capacité des créneaux, délai de préparation, fermetures exceptionnelles. |
 | **Boutique** `/b/<adresse>` | les clients | Le client remplit son bon de commande, choisit un jour puis un créneau (les créneaux complets ne sont pas proposés) et suit sa commande sur une page de confirmation. |
 
-| Boutique publique | Fournée imprimable |
-|---|---|
-| ![Boutique](docs/boutique.png) | ![Fournée](docs/fournee.png) |
+<p align="center">
+  <img src="docs/boutique.png" alt="Boutique publique sur mobile : produits et formats, avec quantités" width="260">
+  &nbsp;&nbsp;
+  <img src="docs/fournee.png" alt="Fournée imprimable : quantités à produire par produit et format, puis la liste des retraits" width="420">
+</p>
+<p align="center"><sub>La boutique d'une boulangerie, sur mobile · la fournée du lendemain, prête à imprimer</sub></p>
 
 Pas encore dans la V1, volontairement : l'acompte en ligne (Stripe Connect), les rappels SMS et l'abonnement. La page d'accueil affiche un tarif envisagé et recueille une liste d'attente.
 
